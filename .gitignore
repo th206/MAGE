@@ -1,0 +1,46 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# OS
+.DS_Store
+Thumbs.db
+
+# GEO download cache (regenerated at runtime via tempdir())
+tmpgeodata/
+
+# Large data / annotation files
+*.sqlite
+*.sqlite.gz
+GEOmetadb*
+*.soft
+*.soft.gz
+*.cel
+*.CEL
+
+# Uploaded / test data files
+*_metadata.txt
+*_sampleinfo*.txt
+*_expr.txt
+*_expr.csv
+expression_all*.txt
+metadata*.txt
+sampleinfo*.txt
+
+# Internal cache files
+.clcinfo
+.fileinfocache
+.orderlist2
+
+# Generated reports / presentations
+*.html
+*.pptx
+*.png
+
+# Large flat files unlikely to belong in the repo
+SDR4*.txt
+GSE312289_*.txt
+GSE312289_*.csv
